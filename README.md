@@ -1,20 +1,36 @@
+
 ### Información del Equipo
+
+- **Proyecto:** Fuga Cero
+- **Curso:** Taller de Diseño en Ingeniería (TEI201)
+- **Grupo:** 2
 - **Integrantes:**
-  - Nombre 1 - Rol 1
-  - Nombre 2 - Rol 2
-  - Nombre 3 - Rol 3
-  - Nombre 4 - Rol 4
-  
-- **ODS Seleccionado:** [Número y nombre]
-- **Problema a resolver:** [Descripción breve]
+  - Juan Zepeda
+  - Joaquín Bruce
+  - Antonio Valenzuela
+  - Gaspar Calatayud
+  - Santiago Inda
+
+- **ODS Seleccionado:** ODS 6 - Agua limpia y saneamiento.
+- **Problema a resolver:** Las fugas de agua en las instalaciones universitarias pueden pasar desapercibidas durante períodos prolongados, generando desperdicio de agua y dificultando las labores de mantenimiento.
 
 ### Descripción del Proyecto
-[Breve descripción de la solución IoT propuesta]
+
+Fuga Cero es un proyecto de innovación que busca desarrollar un sistema accesible y de bajo costo para detectar posibles fugas de agua en instalaciones universitarias.
+
+La solución utiliza un sensor de flujo YF-S201 conectado a una placa Arduino Uno R3. El sistema permite medir el caudal, registrar el tiempo de circulación del agua y calcular el consumo acumulado.
+
+El proyecto contempla alertas ante comportamientos anormales, con el objetivo de facilitar la detección temprana de fugas y reducir el desperdicio de agua.
+
+Durante el semestre se desarrollaron una maqueta, un diseño 3D y un prototipo físico, avanzando desde la representación de la idea hasta las pruebas del sistema.
 
 ### Estado del Proyecto
-- **Versión actual:** v3.0
-- **Última actualización:** [Fecha]
-- **Estado:** Prototipo final
+
+- **Versión actual:** Prototipo físico en etapa de validación.
+- **Última actualización:** 30 de noviembre de 2026.
+- **Estado:** Desarrollo y evaluación del prototipo.
+- **Próximas etapas:** Calibración del sensor, perfeccionamiento de las alertas y validación en condiciones reales.
+
 
 ---
 
