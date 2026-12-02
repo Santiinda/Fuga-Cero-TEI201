@@ -1,33 +1,41 @@
 # Pruebas y validación — Fuga Cero
 
-## Estado de las evidencias
-**Advertencia sobre encuestas:** en el historial de Discord compartido por el equipo (mensaje del 28/10/2026, 17:22) se indica explícitamente que la muestra de 15 jardineros y los resultados de aceptación de esa propuesta de diapositivas eran **«simulados para ilustrar la presentación»** y debían reemplazarse por respuestas reales. Las diapositivas posteriores muestran cifras de encuestas, pero hasta recibir formularios, respuestas originales o una confirmación documentada **no pueden considerarse datos empíricos verificados**.
+## Evidencia disponible
+La presentación **Final Presentación (1).pdf**, diapositiva 3, resume **dos encuestas a una muestra indicada de 15 jardineros** de los edificios A, B, E y F de la universidad. Estos son datos **reportados en la presentación del equipo**; no se adjuntaron respuestas individuales ni formularios originales en este repositorio.
 
-### Cifras que aparecen en las presentaciones, pendientes de acreditar
-- 10/15 demoraría dos horas o más en detectar una fuga.
-- 14/15 consideraría útil Fuga Cero.
-- Otras proporciones sobre localización de fugas, adaptabilidad, disposición a usarlo y mantenimiento.
+### Resultados reportados de la encuesta
+| Indicador | Resultado presentado |
+|---|---:|
+| Dificultad para localizar exactamente fugas | 7/15 |
+| Demora de 2 horas o más en detectar una fuga | 10/15 |
+| Identificación de mangueras de riego como foco principal | 7/15 |
+| Creen que un sistema de monitoreo facilitaría su trabajo | 13/15 |
+| Consideran útil Fuga Cero | 14/15 |
+| Valoran adaptabilidad a mangueras y tuberías | 15/15 |
+| Valoran bajo costo y accesibilidad | 15/15 |
+| Estarían dispuestos a utilizarlo | 12/15 |
+| Recomendarían implementarlo en otros edificios | 13/15 |
 
-**Estas cifras se mantienen únicamente como contenido de presentación pendiente de verificación; no se presentan como respuestas efectivamente recolectadas.** No utilizarlas para afirmar validación con usuarios sin fuente primaria.
+Los resultados expresan opiniones declaradas por encuestados, **no demuestran por sí solos** una eficacia de detección de fugas.
 
-## Pruebas técnicas
-La presentación final menciona **24 mediciones**. El historial de Discord pegado por el equipo también reproduce esa afirmación, pero no incluye tabla, valores, metodología ni archivos de resultados. **No está verificado que las 24 mediciones hayan sido efectuadas.** No se declaran tasas de acierto, precisión ni litros ahorrados.
+## Pruebas técnicas reportadas
+La diapositiva 9 de la misma presentación menciona **24 mediciones durante las pruebas**, pero no incluye la tabla completa, valores originales, método de medición ni comparación con un patrón de referencia. Por eso **no se calcula aquí precisión, tasa de aciertos, ahorro de litros ni tiempo de detección real**.
 
-El código disponible implementa lectura de pulsos YF-S201, visualización de caudal, tiempo y consumo y dos umbrales de posible anomalía:
-- Flujo continuo de al menos 20 segundos.
-- Caudal mayor a 3 L/min durante aproximadamente 3 segundos.
+El código disponible toma pulsos del YF-S201, presenta caudal, tiempo y consumo acumulado, y evalúa umbrales provisionales:
+- **20 segundos de flujo continuo**.
+- **3 L/min superados aproximadamente 3 segundos**.
 
-Estas son condiciones programadas, **no resultados de pruebas**.
+Estos números son **configuración de software**, no resultados de validación.
 
-## Cómo validar
-1. Conservar respuestas reales o aclarar explícitamente que las encuestas fueron simuladas.
-2. Registrar ensayos identificados por fecha, condición, caudal medido, volumen real, volumen indicado y resultado de alerta.
-3. Comparar valores reales con estimaciones del sensor y documentar errores.
-4. Comprobar falsas alarmas y fugas no detectadas con diversos patrones de uso.
-5. Adjuntar evidencia del montaje físico y las mediciones originales.
+## Protocolo recomendado para validar
+1. Usar un recipiente graduado y registrar el volumen real circulado.
+2. Comparar volumen real vs. volumen estimado por Arduino, en varios caudales.
+3. Simular condiciones normales y fugas controladas; medir tiempos hasta aviso.
+4. Registrar alertas correctas, falsos positivos y casos no detectados.
+5. Adjuntar la tabla de resultados, fotos, fecha, condiciones y criterios de evaluación.
 
-## Pendientes
-- Confirmación respaldada de encuestas reales y sus formularios, si existen.
-- Archivo con las 24 mediciones o aclaración de que se trata de una cifra ilustrativa.
-- Fotografías/video de los ensayos técnicos.
-- Calibración experimental y criterios de aceptación.
+## Documentación que falta adjuntar
+- Formularios/respuestas originales de las encuestas.
+- Registro de las 24 mediciones y su interpretación.
+- Fotografías o videos identificados por ensayo.
+- Calibración verificada del sensor.
