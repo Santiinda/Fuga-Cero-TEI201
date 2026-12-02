@@ -24,6 +24,10 @@ El proyecto contempla alertas ante comportamientos anormales, con el objetivo de
 
 Durante el semestre se desarrollaron una maqueta, un diseño 3D y un prototipo físico, avanzando desde la representación de la idea hasta las pruebas del sistema.
 
+### Video del proyecto
+
+[Ver video de presentación de Fuga Cero en YouTube](https://youtu.be/CGlWgtrK4jU)
+
 ### Estado del Proyecto
 
 - **Versión actual:** Prototipo físico en etapa de validación.
