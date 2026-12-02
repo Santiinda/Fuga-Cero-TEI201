@@ -1,20 +1,27 @@
 # Diseño 3D — Fuga Cero
 
-## Objetivo
-Representar la integración de una caja electrónica, el Arduino y el tramo de tubería asociado al sensor de caudal para facilitar la comunicación y planificación del prototipo físico.
+## Archivo original recibido
+El equipo aportó el archivo **`Prototipo+Arduino.f3d`**, en formato nativo exportado de Autodesk Fusion 360. Se verificó que contiene un archivo de diseño Fusion con geometría y una vista previa integrada.
 
-## Material de referencia
-- La presentación **Fuga_Cero 4 (1).pptx**, diapositiva 7, contiene una vista de un modelo CAD con caja y Arduino Uno.
-- La presentación **Fuga_Cero.pptx**, diapositiva 7, contiene un render descrito en las propias notas como **ilustrativo**.
-- Las diapositivas del prototipo también incluyen fotografías de una maqueta física.
+**Estado de publicación:** el archivo CAD está recibido y revisado, pero todavía debe adjuntarse como archivo binario a esta carpeta de GitHub; este texto no sustituye el archivo `.f3d`.
 
-## Archivo CAD pendiente
-Se requiere adjuntar el archivo de diseño editable real (por ejemplo, `.f3d` o formato exportado desde Fusion 360), si el grupo lo conserva, además de renders y medidas verificadas.
+## Descripción del diseño
+La vista previa del archivo muestra:
+- Caja rectangular abierta destinada a alojar la electrónica.
+- Representación del Arduino Uno dentro de la caja.
+- Tramo de tubería que atraviesa el conjunto.
+- Volúmenes cilíndricos asociados a la conexión hidráulica.
+- Elementos de conexión representados en el modelo.
 
-Hasta disponer de esos archivos **no corresponde afirmar** que el repositorio contiene el CAD completo ni planos técnicos de fabricación.
+El modelo corresponde a la **etapa de diseño** y no acredita por sí solo el montaje físico, dimensiones finales, hermeticidad o ensayos de funcionamiento.
 
-## Aspectos a documentar en futuras versiones
-- Dimensiones de caja y tuberías.
-- Ubicación del sensor, pantalla y Arduino.
-- Acceso para mantenimiento y conexión eléctrica.
-- Protección frente a humedad y montaje sobre el terreno.
+## Relación con el prototipo
+Las fotografías del equipo muestran una versión física del montaje con caja, LCD, Arduino y sensor de flujo. La disposición del prototipo puede diferir del modelo CAD, como parte del proceso de iteración.
+
+## Pendientes para documentación de fabricación
+- Incorporar `Prototipo+Arduino.f3d` al repositorio.
+- Añadir dimensiones verificadas y materiales si se dispone de ellos.
+- Incluir planos o vistas de fabricación únicamente si existen.
+
+## Relación con el proyecto
+El diseño permite estudiar cómo organizar y proteger la electrónica alrededor de una instalación de agua. Las medidas y compatibilidad hidráulica deben comprobarse antes de su implementación.
