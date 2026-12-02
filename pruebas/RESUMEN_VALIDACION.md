@@ -17,28 +17,21 @@ En la **presentación final** de Fuga Cero se exponen resultados de encuestas a 
 | Estarían dispuestos a utilizarlo | 12 de 15 |
 | Recomendarían implementarlo en otros edificios | 13 de 15 |
 
-Estas cifras se registran como **resultados comunicados por el equipo en la presentación final**. La presentación resume los resultados; los formularios o respuestas individuales pueden adjuntarse como evidencia complementaria cuando estén disponibles.
+Estas cifras se registran como **resultados comunicados por el equipo en la presentación final**.
 
-## Pruebas técnicas
-La presentación final informa la realización de **24 mediciones** durante las pruebas del proyecto. El equipo desarrolló una versión con sensor YF-S201, Arduino Uno, pantalla LCD y LED.
+## Evaluación del sistema
 
-El código documentado permite:
-- Medir el caudal en litros por minuto.
-- Calcular el volumen acumulado en litros.
+La versión documentada integra un sensor de flujo YF-S201, Arduino Uno R3, una pantalla LCD y un indicador LED.
+
+El código permite:
+- Calcular caudal en litros por minuto.
 - Registrar el tiempo de flujo continuo.
-- Señalizar posibles anomalías mediante un LED y mensajes en LCD.
+- Estimar el consumo acumulado en litros.
+- Mostrar las lecturas en la pantalla LCD.
+- Encender un LED y mostrar un aviso cuando se activa una condición de alerta.
 
 ### Condiciones de alerta configuradas
 - Flujo continuo durante **20 segundos**.
 - Caudal mayor a **3 L/min** durante aproximadamente **3 segundos**.
 
-Estas condiciones son parámetros del programa; no representan por sí solas porcentajes de exactitud.
-
-## Mejoras identificadas
-- Calibrar el sensor con volúmenes conocidos.
-- Comparar mediciones del sistema con referencias.
-- Probar fugas controladas de distinta magnitud.
-- Evaluar falsas alertas y reforzar protección del montaje.
-
-## Evidencia complementaria
-Se pueden adjuntar los registros originales de las 24 mediciones, fotografías de ensayos y formularios de encuesta para aumentar la trazabilidad de los resultados presentados. No se asignan porcentajes de precisión ni ahorro de agua que la presentación no proporcione.
+Estos criterios permiten señalar posibles anomalías del flujo. Por sí solos no establecen la precisión del sensor ni confirman que exista una fuga.
