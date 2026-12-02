@@ -22,9 +22,8 @@ El código configura alertas por 20 segundos de flujo continuo o por caudal mayo
 - Diseño 3D mostrado en los materiales del proyecto.
 - Código Arduino, incluyendo versión con LCD.
 - Tablero Miro que documenta etapas de diseño.
-- **24 mediciones** reportadas en la presentación final como parte de las pruebas del equipo.
 
-## Evaluación y mejoras
-La investigación con usuarios y las mediciones se describen con las cifras presentadas por el equipo, sin atribuir tasas de precisión no informadas. Las próximas mejoras contemplan calibración del sensor, pruebas con distintos caudales y refuerzo de la protección del montaje.
+## Evaluación del sistema
+La versión documentada integra la medición del flujo de agua, la visualización de información y la señalización de posibles anomalías. La presentación final incluye además los resultados de la investigación con usuarios.
 
-La documentación técnica detallada está organizada en las carpetas de hardware, software, iteraciones y pruebas.
+Como próximas mejoras se contempla calibrar el sensor, evaluar distintos caudales y reforzar la protección del montaje.
