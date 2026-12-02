@@ -1,31 +1,31 @@
-# Resumen documental — Fuga Cero
+# Resumen del proyecto — Fuga Cero
 
-**Curso:** Taller de Diseño en Ingeniería, TEI201 — Grupo 2, Universidad Adolfo Ibáñez.
+**Curso:** Taller de Diseño en Ingeniería (TEI201), grupo 2, Universidad Adolfo Ibáñez.
 
-**Integrantes:** Juan Zepeda, Joaquín Bruce, Antonio Valenzuela, Gaspar Calatayud y Santiago Inda.
+**Equipo:** Juan Zepeda, Joaquín Bruce, Antonio Valenzuela, Gaspar Calatayud y Santiago Inda.
 
-**ODS:** 6 — Agua limpia y saneamiento.
+**ODS relacionado:** ODS 6 — Agua limpia y saneamiento.
 
-## Necesidad identificada
-El proyecto aborda la detección tardía de posibles fugas en instalaciones universitarias y de riego, que genera desperdicio de agua y demanda revisiones manuales.
+## Problema
+Las fugas de agua en instalaciones de riego y tuberías pueden pasar desapercibidas, lo que dificulta su detección y puede generar desperdicio de agua.
 
-La presentación final resume encuestas atribuidas a 15 jardineros de edificios A, B, E y F. Por ejemplo, 10/15 reportaron demoras de dos horas o más para detectar algunas fugas y 14/15 consideran útil la propuesta. Consultar `pruebas/RESUMEN_VALIDACION.md` para el detalle y sus limitaciones.
+## Solución
+Se diseñó un sistema de monitoreo con sensor de flujo YF-S201 y Arduino Uno R3. El programa disponible calcula caudal, tiempo de flujo y volumen acumulado; muestra los datos en una LCD 16×2 y enciende un LED cuando se cumple una condición programada de posible anomalía.
 
-## Propuesta
-Un sensor YF-S201 mide el paso de agua; un Arduino Uno R3 calcula caudal, tiempo de flujo y volumen acumulado; una pantalla LCD I2C visualiza información y un LED indica alertas según umbrales del programa.
+El código configura dos condiciones iniciales: 20 segundos de flujo continuo o caudal mayor a 3 L/min durante aproximadamente 3 segundos. Una alerta no prueba por sí misma que haya una fuga.
 
-El código disponible evalúa dos condiciones iniciales: flujo continuo de 20 segundos y caudal sobre 3 L/min durante aproximadamente 3 segundos. Estas condiciones son señales de posible anomalía, **no una confirmación automática de fuga**.
+## Desarrollo documentado
+- Maqueta y representaciones del prototipo.
+- Diseño 3D mostrado en el material de presentación.
+- Código Arduino y su versión con LCD.
+- Registro visual de etapas en el tablero Miro.
 
-## Evidencia aportada
-- Presentaciones del grupo sobre problema, solución, maqueta y evolución del prototipo.
-- Diseño CAD mostrado en diapositivas.
-- Código Arduino para pantalla LCD y LED.
-- Diapositiva que reporta 24 mediciones técnicas, pendientes de adjuntar con registros originales.
+## Validación
+Las presentaciones contienen menciones a encuestas y pruebas técnicas, pero faltan los registros originales para corroborar cifras y resultados. Por ello, esta documentación no reproduce números no verificables ni declara eficacia cuantificada.
 
-## Riesgos y próximos pasos
-1. Calibrar el sensor frente a volúmenes conocidos.
-2. Ajustar umbrales a distintos patrones de uso y medir falsas alarmas.
-3. Comprobar montaje y resistencia ambiental.
-4. Evaluar una instalación piloto y documentar pruebas reproducibles.
+## Próximos pasos
+- Adjuntar archivo de Fusion 360, fotos originales y conexiones verificadas.
+- Calibrar el sensor y documentar pruebas con datos reales.
+- Evaluar condiciones que causen falsas alertas y ajustar criterios de detección.
 
-**Importante:** el cálculo de 1.440 L perdidos en un día para una fuga constante de 1 L/min es un ejemplo aritmético, no una medición hecha en la UAI. Los valores de precios comparativos presentados en diapositivas no están aquí verificados con cotizaciones actuales.
+El repositorio reúne el desarrollo disponible del prototipo y distingue las características del código de las mejoras futuras.
