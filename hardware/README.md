@@ -1,51 +1,26 @@
-# Hardware - Documentación
+# Hardware — Fuga Cero
 
-## Contenido
-Esta carpeta contiene toda la documentación técnica del hardware del proyecto.
+El prototipo utiliza un **Arduino Uno R3**, un sensor de flujo **YF-S201**, una **pantalla LCD 16×2 I2C** y un **LED de alerta**. Para el montaje se emplearon elementos de tubería y conexiones hidráulicas.
 
-### 📁 Carpetas
+## Conexiones definidas en el código disponible
 
-#### `esquemas/`
-Diagramas de circuitos y esquemáticos del sistema
+| Elemento | Conexión |
+|---|---|
+| YF-S201 (señal) | Arduino D2 |
+| LED de alerta | Arduino D9 |
+| LCD I2C (SDA/SCL) | Arduino A4/A5 |
+| LCD I2C (dirección) | 0x27 |
 
-#### `bom/`
-Bill of Materials (Lista de materiales)
+La alimentación, resistencia del LED y disposición física de cables deben verificarse en el montaje real. No se publica un diagrama eléctrico definitivo ni un consumo de energía no medido.
 
-#### `fotos/`
-Fotografías de alta resolución del prototipo ensamblado
+## Función de los componentes
 
----
+- **YF-S201:** entrega pulsos según el paso de agua.
+- **Arduino Uno R3:** estima caudal y volumen y evalúa dos criterios de posible fuga.
+- **LCD:** muestra caudal, tiempo, consumo y alertas.
+- **LED:** indica que se activó una condición de alerta.
 
-## Instrucciones de Ensamble
+La descripción del sistema está ampliada en [INVENTARIO_FUGA_CERO.md](INVENTARIO_FUGA_CERO.md).
 
-### Componentes Principales
-1. [Componente 1] - Función
-2. [Componente 2] - Función
-3. [Componente 3] - Función
-
-### Pasos de Ensamblaje
-1. [Paso 1]
-2. [Paso 2]
-3. [Paso 3]
-
-### Precauciones
-- ⚠️ [Precaución 1]
-- ⚠️ [Precaución 2]
-
----
-
-## Especificaciones Técnicas
-
-**Alimentación:** [Voltaje y corriente]  
-**Consumo:** [Watts/mA]  
-**Dimensiones:** [mm x mm x mm]  
-**Peso:** [gramos]
-
----
-
-## Troubleshooting
-
-| Problema | Posible Causa | Solución |
-|----------|---------------|----------|
-| [Problema 1] | [Causa] | [Solución] |
-| [Problema 2] | [Causa] | [Solución] |
+## Evidencia pendiente
+Fotografías originales y verificables del montaje físico, diagrama de conexiones y lista de materiales efectivamente utilizados con sus cantidades. No se agregan valores de alimentación, costo ni dimensiones que no hayan sido confirmados.
