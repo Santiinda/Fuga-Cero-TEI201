@@ -6,26 +6,28 @@
 
 **ODS:** 6 — Agua limpia y saneamiento.
 
-## Necesidad identificada
-El proyecto aborda la detección tardía de posibles fugas en instalaciones universitarias y de riego, que genera desperdicio de agua y demanda revisiones manuales.
+## Necesidad abordada
+El equipo propone facilitar la detección temprana de posibles fugas en instalaciones universitarias y sistemas de riego, reduciendo la necesidad de revisiones manuales y el desperdicio potencial de agua.
 
-La presentación final resume encuestas atribuidas a 15 jardineros de edificios A, B, E y F. Por ejemplo, 10/15 reportaron demoras de dos horas o más para detectar algunas fugas y 14/15 consideran útil la propuesta. Consultar `pruebas/RESUMEN_VALIDACION.md` para el detalle y sus limitaciones.
+**Estado de la investigación con usuarios:** el historial de Discord (28/10/2026, 17:22) reconoce que una encuesta ilustrativa a 15 jardineros y sus resultados eran **simulados**. Las presentaciones posteriores contienen cifras, pero no se aportaron formularios ni respuestas originales que permitan confirmar que se reemplazaron las simulaciones por datos de campo. Se documentan como **no verificados**, no como hallazgos reales. Véase `pruebas/RESUMEN_VALIDACION.md`.
 
-## Propuesta
-Un sensor YF-S201 mide el paso de agua; un Arduino Uno R3 calcula caudal, tiempo de flujo y volumen acumulado; una pantalla LCD I2C visualiza información y un LED indica alertas según umbrales del programa.
+## Solución programada
+Arduino Uno R3 con sensor YF-S201, pantalla LCD 16×2 I2C y LED de alerta. El programa `software/src/FugaCero.ino` calcula caudal, tiempo y consumo acumulado. Sus criterios iniciales de alerta son flujo continuo de 20 segundos o caudal mayor a 3 L/min durante aproximadamente 3 segundos. Una alerta no demuestra automáticamente una fuga.
 
-El código disponible evalúa dos condiciones iniciales: flujo continuo de 20 segundos y caudal sobre 3 L/min durante aproximadamente 3 segundos. Estas condiciones son señales de posible anomalía, **no una confirmación automática de fuga**.
+## Material aportado
+- Presentaciones de la idea, prototipos y evolución del diseño.
+- Miro con fotografías de etapas, diseño 3D y planificación.
+- Código Arduino actualizado con LCD y LED.
+- Mención de 24 mediciones técnicas en diapositivas, sin registros originales que permitan verificar su ejecución.
+- Historial de Discord con archivos y referencias a prototipos y a un script Python para **generar geometría en Fusion 360**, que no equivale a un sistema Python de comunicación serial.
 
-## Evidencia aportada
-- Presentaciones del grupo sobre problema, solución, maqueta y evolución del prototipo.
-- Diseño CAD mostrado en diapositivas.
-- Código Arduino para pantalla LCD y LED.
-- Diapositiva que reporta 24 mediciones técnicas, pendientes de adjuntar con registros originales.
+**Advertencia sobre imágenes:** el tablero Miro rotula una imagen del «producto final» como creada con IA; no debe tomarse como evidencia de una prueba física.
 
-## Riesgos y próximos pasos
-1. Calibrar el sensor frente a volúmenes conocidos.
-2. Ajustar umbrales a distintos patrones de uso y medir falsas alarmas.
-3. Comprobar montaje y resistencia ambiental.
-4. Evaluar una instalación piloto y documentar pruebas reproducibles.
+## Pendientes de verificación y mejora
+1. Fotografías reales y archivo CAD editable de Fusion 360.
+2. Comprobantes de resultados de pruebas y mediciones, incluyendo calibración del sensor.
+3. Aclarar con el equipo cuáles datos de encuesta y medición son reales y cuáles ilustrativos.
+4. Verificar si existió un programa Python de lectura serial distinto al script de modelado 3D.
+5. Ensayar umbrales de detección y evaluar falsas alarmas.
 
-**Importante:** el cálculo de 1.440 L perdidos en un día para una fuga constante de 1 L/min es un ejemplo aritmético, no una medición hecha en la UAI. Los valores de precios comparativos presentados en diapositivas no están aquí verificados con cotizaciones actuales.
+**Nota:** 1.440 L/día para un flujo constante de 1 L/min es un ejemplo matemático, no una medición de pérdidas en la UAI.
